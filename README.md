@@ -1,2 +1,0 @@
-# job-board
-job-board
