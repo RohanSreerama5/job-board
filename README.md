@@ -4,13 +4,13 @@ Access Job Web App:
 http://34.36.211.145/
 
 Access Grafana Monitoring:
-Run kubectl -n monitoring port-forward svc/kube-prometheus-stack-grafana 3001:80 
+Run: 
+```
+kubectl -n monitoring port-forward svc/kube-prometheus-stack-grafana 3001:80
+```
 Visit http://localhost:3001/dashboards
 
-Design: 
-Job Board Web App Deployed in GKE with HPA and cluster autoscaling features. 
-
-## The system 
+## The system  - a Job Board Web App Deployed in GKE 
 
 A job board web application — post jobs, browse jobs, view a job
 detail — deployed on Google Kubernetes Engine. 
