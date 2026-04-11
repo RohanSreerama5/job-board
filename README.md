@@ -1,4 +1,4 @@
-
+# Job Board - Application & Infrastructure
 
 Access Job Web App: 
 http://34.36.211.145/
@@ -50,3 +50,7 @@ JSON logs, and a custom Grafana dashboard for app-level monitoring.
  [Grafana]     ← custom "Job Board — App" dashboard + bundled dashboards
  [Alertmanager, kube-state-metrics, node-exporter] — via kube-prometheus-stack
 ```
+Detailed Architecture Diagram
+
+<img width="1060" height="577" alt="Screenshot 2026-04-10 at 6 35 59 PM" src="https://github.com/user-attachments/assets/bcb29a22-ca9f-4db0-a11f-b377456abf63" />
+
