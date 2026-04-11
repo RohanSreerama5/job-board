@@ -1,0 +1,20 @@
+.DS_Store
+node_modules
+.next
+out
+.env
+.env.local
+.env.*.local
+
+# Terraform
+infra/.terraform/
+infra/.terraform.lock.hcl
+infra/*.tfstate
+infra/*.tfstate.*
+infra/*.tfplan
+infra/terraform.tfvars
+infra/override.tf
+infra/override.tf.json
+
+# Reference material that shouldn't ship in the zip
+/Rohan-Sreerama/
