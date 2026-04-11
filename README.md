@@ -15,7 +15,7 @@ Visit http://localhost:3001/dashboards
 A job board web application — post jobs, browse jobs, view a job
 detail — deployed on Google Kubernetes Engine. 
 
-The web tier is a single Next.js 14 service (server-rendered HTML + JSON API in the same binary),
+The web tier is a single Next.js service (server-rendered HTML + JSON API in the same binary),
 backed by Postgres running in-cluster. 
 
 The entire stack — GCP infrastructure, Kubernetes resources, and the observability stack — is defined in Terraform
